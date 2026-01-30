@@ -18,9 +18,9 @@
 
 ```typescript
 const whoAmI = {
-    name: "Your Name",
-    role: "Full Stack Developer | Cloud Architect | AI Enthusiast",
-    location: "🌍 Your City, Country",
+    name: "Abhijith",
+    role: "Full Stack Developer | Commuinty",
+    location: "🌍 Kerala, India",
     currentFocus: "Building scalable applications & contributing to open source",
     languages: ["JavaScript", "Python", "TypeScript", "Go", "Rust"],
     architecture: ["Microservices", "Event-Driven", "Serverless"],
@@ -41,17 +41,17 @@ const whoAmI = {
 ## 🔥 My GitHub Stats
 
 <!-- GitHub Stats Card -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=abhi-jithb&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
 
 <!-- GitHub Streak Stats -->
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=abhi-jithb&theme=tokyonight&hide_border=true&background=0D1117"/>
 
 </div>
 
 <div align="center">
 
 <!-- Language Stats -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhi-jithb&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
 </div>
 
@@ -126,7 +126,7 @@ const whoAmI = {
 ## 📊 Contribution Graph
 
 <!-- GitHub Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A9FEF7&line=00E676&point=F97BFB" alt="GitHub Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhi-jithb&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A9FEF7&line=00E676&point=F97BFB" alt="GitHub Activity Graph" />
 
 </div>
 
@@ -137,7 +137,7 @@ const whoAmI = {
 ## 🏆 GitHub Trophies
 
 <!-- Trophy Stats -->
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=abhi-jithb&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
 
 </div>
 
@@ -153,9 +153,9 @@ const whoAmI = {
 <tr>
 <td width="50%">
 
-### 🚀 [Project Name 1](https://github.com/YOUR_USERNAME/project-1)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-1?style=social)
-![Forks](https://img.shields.io/github/forks/YOUR_USERNAME/project-1?style=social)
+### 🚀 [Project Name 1](https://github.com/abhi-jithb/project-1)
+![Stars](https://img.shields.io/github/stars/abhi-jithb/project-1?style=social)
+![Forks](https://img.shields.io/github/forks/abhi-jithb/project-1?style=social)
 
 **Description:** A cutting-edge application that revolutionizes [problem domain]. Built with modern tech stack and best practices.
 
@@ -164,9 +164,9 @@ const whoAmI = {
 </td>
 <td width="50%">
 
-### 🌟 [Project Name 2](https://github.com/YOUR_USERNAME/project-2)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-2?style=social)
-![Forks](https://img.shields.io/github/forks/YOUR_USERNAME/project-2?style=social)
+### 🌟 [Project Name 2](https://github.com/abhi-jithb/project-2)
+![Stars](https://img.shields.io/github/stars/abhi-jithb/project-2?style=social)
+![Forks](https://img.shields.io/github/forks/abhi-jithb/project-2?style=social)
 
 **Description:** An innovative solution for [specific problem]. Features real-time updates and scalable architecture.
 
@@ -178,9 +178,9 @@ const whoAmI = {
 <tr>
 <td width="50%">
 
-### 💡 [Project Name 3](https://github.com/YOUR_USERNAME/project-3)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-3?style=social)
-![Forks](https://img.shields.io/github/forks/YOUR_USERNAME/project-3?style=social)
+### 💡 [Project Name 3](https://github.com/abhi-jithb/project-3)
+![Stars](https://img.shields.io/github/stars/abhi-jithb/project-3?style=social)
+![Forks](https://img.shields.io/github/forks/abhi-jithb/project-3?style=social)
 
 **Description:** Open-source tool that helps developers [specific benefit]. Used by 1000+ developers worldwide.
 
@@ -189,9 +189,9 @@ const whoAmI = {
 </td>
 <td width="50%">
 
-### 🎯 [Project Name 4](https://github.com/YOUR_USERNAME/project-4)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-4?style=social)
-![Forks](https://img.shields.io/github/forks/YOUR_USERNAME/project-4?style=social)
+### 🎯 [Project Name 4](https://github.com/abhi-jithb/project-4)
+![Stars](https://img.shields.io/github/stars/abhi-jithb/project-4?style=social)
+![Forks](https://img.shields.io/github/forks/abhi-jithb/project-4?style=social)
 
 **Description:** AI-powered application leveraging machine learning to [specific functionality]. Achieving 95%+ accuracy.
 
@@ -208,10 +208,10 @@ const whoAmI = {
 ## 📈 Detailed GitHub Metrics
 
 <!-- Detailed Stats -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" alt="Profile Details"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhi-jithb&theme=tokyonight" alt="Profile Details"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=tokyonight" alt="Repos Per Language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=tokyonight" alt="Most Commit Language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhi-jithb&theme=tokyonight" alt="Repos Per Language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhi-jithb&theme=tokyonight" alt="Most Commit Language"/>
 
 </div>
 
@@ -274,8 +274,8 @@ open_to:
 
 <div align="center">
 
-💻 **Full-Stack Development** | ☁️ **Cloud Architecture** | 🐳 **DevOps & CI/CD** | 🤖 **AI/ML Integration**  
-📱 **Mobile Development** | 🔐 **Security Best Practices** | 📊 **System Design** | 🚀 **Performance Optimization**
+💻 **Full-Stack Development**   
+📱 **Mobile Development** 
 
 </div>
 
@@ -285,12 +285,12 @@ open_to:
 
 ## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/YOUR_USERNAME)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)](https://yourportfolio.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhi-jithb)
+[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/abhi-jithb)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)](https://abhijithb.vercel.app)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![Dev.to](https://img.shields.io/badge/-Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/YOUR_USERNAME)
-[![Medium](https://img.shields.io/badge/-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_USERNAME)
+[![Dev.to](https://img.shields.io/badge/-Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/abhi-jithb)
+[![Medium](https://img.shields.io/badge/-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@abhi-jithb)
 [![Stack Overflow](https://img.shields.io/badge/-Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/YOUR_ID)
 
 </div>
@@ -301,9 +301,9 @@ open_to:
 
 ## 💰 Support My Work
 
-[![Buy Me A Coffee](https://img.shields.io/badge/-Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/YOUR_USERNAME)
-[![PayPal](https://img.shields.io/badge/-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/YOUR_USERNAME)
-[![GitHub Sponsors](https://img.shields.io/badge/-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/YOUR_USERNAME)
+[![Buy Me A Coffee](https://img.shields.io/badge/-Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/abhi-jithb)
+[![PayPal](https://img.shields.io/badge/-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/abhi-jithb)
+[![GitHub Sponsors](https://img.shields.io/badge/-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/abhi-jithb)
 
 </div>
 
@@ -313,9 +313,9 @@ open_to:
 
 ## 📊 Profile Views & Followers
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=blue&labelColor=1c1c1c)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&color=yellow&labelColor=1c1c1c)
+![Profile Views](https://komarev.com/ghpvc/?username=abhi-jithb&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/abhi-jithb?style=for-the-badge&color=blue&labelColor=1c1c1c)
+![Stars](https://img.shields.io/github/stars/abhi-jithb?style=for-the-badge&color=yellow&labelColor=1c1c1c)
 
 </div>
 
@@ -326,7 +326,7 @@ open_to:
 ## 🐍 Contribution Snake
 
 <!-- GitHub Contribution Snake -->
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/abhi-jithb/abhi-jithb/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 </div>
 
@@ -359,7 +359,7 @@ open_to:
 ### 🎵 Currently Vibing To
 
 <!-- Spotify Playing Widget -->
-[![Spotify](https://novatorem-YOUR_USERNAME.vercel.app/api/spotify)](https://open.spotify.com/user/YOUR_SPOTIFY_ID)
+[![Spotify](https://novatorem-abhi-jithb.vercel.app/api/spotify)](https://open.spotify.com/user/Think_Wiered)
 
 </div>
 
